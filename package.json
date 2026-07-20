@@ -4,7 +4,7 @@
   "private": true,
   "homepage": "https://gopikrishnanarra.github.io/inventory/",
   "dependencies": {
-    "axios": "^1.17.0",
+    "axios": "^1.18.0",
     "gh-pages": "^6.3.0",
     "prop-types": "latest",
     "react": "^16.14.0",
